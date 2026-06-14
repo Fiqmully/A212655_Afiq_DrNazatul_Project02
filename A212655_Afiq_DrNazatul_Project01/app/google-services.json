@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1069506760562",
+    "project_id": "kanji-saved-cloud",
+    "storage_bucket": "kanji-saved-cloud.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069506760562:android:244786d34b3139ea9657eb",
+        "android_client_info": {
+          "package_name": "com.example.a212655_afiq_drnazatul_lab01"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2jgRY9C2AA5cOa3hyqvN4dklNNUC9s2o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
